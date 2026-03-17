@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.79.1 (2026-03-17)
+
+Full Changelog: [sdk-v0.79.0...sdk-v0.79.1](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v0.79.0...sdk-v0.79.1)
+
+### Chores
+
+* **internal:** tweak CI branches ([4a5819e](https://github.com/anthropics/anthropic-sdk-typescript/commit/4a5819e9e820a926add4df134a6a4d6d0e65c196))
+
 ## 0.79.0 (2026-03-16)
 
 Full Changelog: [sdk-v0.78.0...sdk-v0.79.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v0.78.0...sdk-v0.79.0)
